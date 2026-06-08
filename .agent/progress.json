@@ -1,0 +1,13 @@
+{
+  "current_topic": 5,
+  "completed_topics": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "active_project": "project_002",
+  "completed_projects": [
+    "project_001"
+  ]
+}
